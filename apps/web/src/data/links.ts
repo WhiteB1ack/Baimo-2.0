@@ -27,12 +27,12 @@ export const links: LinkGroup[] = [
     title: 'Good Links',
     links: [
       {
-        title: 'Website A',
-        url: 'https://example.com'
+        title: 'The book of Shader',
+        url: 'https://thebookofshaders.com/'
       },
       {
-        title: 'Website B',
-        url: 'https://example.com'
+        title: 'Shadertoy',
+        url: 'https://www.shadertoy.com/'
       }
     ]  
   },  
@@ -41,8 +41,8 @@ export const links: LinkGroup[] = [
     title: 'Useful Links',
     links: [
       {
-        title: 'Tool A',
-        url: 'https://example.com'
+        title: 'CodeKey Run',
+        url: 'https://ckey.run/'
       },
       {
         title: 'Tool B',
