@@ -33,6 +33,10 @@ export const links: LinkGroup[] = [
       {
         title: 'Shadertoy',
         url: 'https://www.shadertoy.com/'
+      },
+      {
+        title: 'Golan Levin',
+        url: 'http://www.flong.com/archive/index.html'
       }
     ]  
   },  
