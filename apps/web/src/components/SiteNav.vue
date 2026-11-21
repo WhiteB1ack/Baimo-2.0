@@ -4,24 +4,24 @@
 
 const navItems = [
   {
-    label: 'lab.',
-    to: '/lab'
+    label: 'notes.',
+    to: '/notes'
   },
   {
-    label: 'projects.',
-    to: '/projects'
+    label: 'works.',
+    to: '/works'
   },
   {
-    label: 'code.',
-    to: '/code'
+    label: 'systems.',
+    to: '/systems'
   },
   {
     label: 'about.',
     to: '/about'
   },
   {
-    label: 'calender',
-    to: '/calender'
+    label: 'log.',
+    to: '/log'
   },  
   {
     label: 'links.',

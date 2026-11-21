@@ -1,6 +1,9 @@
 import { createRouter, createWebHistory } from "vue-router"; 
-import Home from "../pages/Home/Home.vue";
-import ProjectLayout from "../layouts/ProjectLayout.vue";
+import Home from "../pages/home/home.vue";
+import WorkLayout from "../layouts/Work/WorkLayout.vue";
+import NoteLayout from "../layouts/Note/NoteLayout.vue";
+import SystemLayout from "../layouts/System/SystemLayout.vue";
+import LogLayout from "../layouts/Log/LogLayout.vue";
 
 const router = createRouter({
   history: createWebHistory(),
@@ -10,8 +13,8 @@ const router = createRouter({
       component: Home,
     },
     {
-      path: '/projects',
-      component: ProjectLayout,
+      path: '/works',
+      component: WorkLayout,
       children: [
         {
           path: 'shader/theBookofShader',
@@ -20,21 +23,21 @@ const router = createRouter({
               path: '01_shapingFunction',
               component: () => 
                 import(
-                  '../pages/Projects/Shader/theBookofShader/01_shapingFunction/01_shapingFunction.vue'
+                  '../pages/works/shader/theBookofShader/01_shapingFunction/01_shapingFunction.vue'
                 )
             },
             {
               path: '02_Colors',
               component: () => 
                 import(
-                  '../pages/Projects/Shader/theBookofShader/02_Colors/02_Colors.vue'
+                  '../pages/works/shader/theBookofShader/02_Colors/02_Colors.vue'
                 )
             },
             {
               path: '03_shapes',
               component: () => 
                 import(
-                  '../pages/Projects/Shader/theBookofShader/03_Shapes/03_Shapes.vue'
+                  '../pages/works/shader/theBookofShader/03_Shapes/03_Shapes.vue'
                 )
             },            
           ]
@@ -46,28 +49,35 @@ const router = createRouter({
               path: '00_blenderFlag',
               component: () => 
                 import(
-                  '../pages/Projects/Blender/00_BlenderFlag.vue'
+                  '../pages/works/Blender/00_BlenderFlag.vue'
                 )
             },
             {
               path: '01_Foxes',
               component: () => 
                 import(
-                  '../pages/Projects/Blender/01_Foxes.vue'
+                  '../pages/works/Blender/01_Foxes.vue'
                 )
             },
             {
               path: '02_HollowKnight',
               component: () => 
                 import(
-                  '../pages/Projects/Blender/02_HollowKnight.vue'
+                  '../pages/works/Blender/02_HollowKnight.vue'
                 )
             },
             {
               path: '03_GirlinWheats',
               component: () => 
                 import(
-                  '../pages/Projects/Blender/03_Girlinwheats.vue'
+                  '../pages/works/Blender/03_Girlinwheats.vue'
+                )
+            },
+            {
+              path: '04_100days',
+              component: () => 
+                import(
+                  '../pages/works/Blender/04_100days.vue'
                 )
             }                                    
           ]
@@ -77,27 +87,93 @@ const router = createRouter({
     {
       path: '/links',
       component: () => 
-        import ('../pages/Links/Links.vue')
+        import ('../pages/links/links.vue')
     },
     {
-      path: '/lab',
-      component: () => 
-        import ('../pages/Lab/Lab.vue')
+      path: '/notes',
+      component: NoteLayout,
+      children: [
+        {
+          path: 'Patterns',
+          children: [
+            {
+              path: 'Fastify',
+              component: () => import('../pages/notes/Patterns/01-Fastify.vue')
+            },
+            {
+              path: 'Prisma',
+              component: () => import('../pages/notes/Patterns/02-Prisma.vue')
+            },
+            {
+              path: 'Typebox',
+              component: () => import('../pages/notes/Patterns/03-Typebox.vue')
+            },
+            {
+              path: 'Vue3',
+              component: () => import('../pages/notes/Patterns/04-Vue3.vue')
+            }
+          ]
+        },
+        {
+          path: 'Decisions',
+          children: []
+        },
+        {
+          path: 'Postmortems',
+          children: [
+            {
+              path: 'useComponents',
+              component: () => import('../pages/notes/Postmortems/01-useComponentsfull.vue')
+            }
+          ]
+        },
+        {
+          path: 'Questions',
+          children: []
+        },
+      ]
     },
     {
       path: '/about',
       component: () => 
-        import ('../pages/About/About.vue')
+        import ('../pages/about/about.vue')
     },
     {
-      path: '/code',
-      component: () =>
-        import ('../pages/Code/Code.vue')
+      path: '/systems',
+      component: SystemLayout,
+      children: [ 
+        {
+          path: 'Fullstack',
+          children: [
+            {
+              path: 'url_shortener',
+              component: () => import('../pages/systems/Fullstack/URL-Shortener.vue')
+            }
+          ]
+        },
+        {
+          path: 'Backend',
+          children: [
+          ]
+        },        
+        {
+          path: 'Frontend',
+          children: [
+          ]
+        },
+        {
+          path: 'Agent',
+          children: [
+          ]
+        },                    
+      ]
     },
     {
-      path: '/calender',
-      component: () =>
-        import ('../pages/Calender/Calender.vue')
+      path: '/log',
+      component: LogLayout,
+      children: [
+
+      ]
     }
   ]
 })

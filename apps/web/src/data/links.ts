@@ -24,7 +24,7 @@ export const links: LinkGroup[] = [
   },
 
   {
-    title: 'Good Links',
+    title: 'Shader Links',
     links: [
       {
         title: 'The book of Shader',
@@ -37,20 +37,42 @@ export const links: LinkGroup[] = [
       {
         title: 'Golan Levin',
         url: 'http://www.flong.com/archive/index.html'
+      },
+      {
+        title: 'patriciogonzalezvivo',
+        url: 'https://patriciogonzalezvivo.com/'
       }
     ]  
   },  
 
   {
+    title: '3D Links',
+    links: [
+      {
+        
+        title: '克劳德',
+        url: 'https://zeno.is-a.dev/'
+      },
+      {
+        title: '酒宴',
+        url: 'santionispirits.com'
+      },
+      {
+        title: 'Models Download',
+        url: 'https://models.spriters-resource.com/'
+      }
+    ]
+  },
+  {
     title: 'Useful Links',
     links: [
       {
-        title: 'CodeKey Run',
+        title: '软件破解',
         url: 'https://ckey.run/'
       },
       {
-        title: 'Tool B',
-        url: 'https://example.com'
+        title: '在线编译平台',
+        url: 'https://www.mycompiler.io/'
       }
     ]  
   },  

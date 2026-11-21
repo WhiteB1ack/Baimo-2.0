@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import { projects } from '../data/projects'
+import { notes } from '../../data/note'
 
-const groups = ['GLSL', 'Three.js', 'Blender', 'ASCII']
+const groups = ['Patterns', 'Postmortems', 'Decisions', 'Questions']
 </script>
 
 <template>
@@ -16,8 +16,8 @@ const groups = ['GLSL', 'Three.js', 'Blender', 'ASCII']
     </p>
 
     <p>
-      <RouterLink to="/projects">
-        &lt; project thumbnails
+      <RouterLink to="/notes">
+        &lt; Systems thumbnails
       </RouterLink>
     </p>
 
@@ -33,13 +33,13 @@ const groups = ['GLSL', 'Three.js', 'Blender', 'ASCII']
         </li>
 
         <li
-          v-for="project in projects.filter(
-            project => project.category === group
+          v-for="note in notes.filter(
+            note => note.category === group
           )"
-          :key="project.path"
+          :key="note.path"
         >
-          <RouterLink :to="project.path">
-            {{ project.title }}
+          <RouterLink :to="note.path">
+            {{ note.title }}
           </RouterLink>
         </li>
 

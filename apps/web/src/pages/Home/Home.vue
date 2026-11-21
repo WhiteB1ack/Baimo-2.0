@@ -24,80 +24,86 @@
 
   <section class="projectgroup">
     <article
-      v-for="project in projects"
-      :key = "project.path"
+      v-for="work in works"
+      :key = "work.path"
       class="homethumb"
     >
-      <RouterLink :to="project.path" class="nohover">
+      <RouterLink :to="work.path" class="nohover">
         <img 
-          :src="project.image" 
-          :alt="project.title"
+          :src="work.image" 
+          :alt="work.title"
           width="180"
           height="180"
         >
       </RouterLink>
 
       <br>
-      <RouterLink :to="project.path">
-        {{ project.title }}
+      <RouterLink :to="work.path">
+        {{ work.title }}
       </RouterLink>
 
       <br>
-      {{ project.date }}
+      {{ work.date }}
     </article>
   </section>
 
 </template>
 
 <script setup lang="ts">
-const projects = [
+const works = [
   {
     title: '01-Shader-Shaping Function',
     date:  'Jun. | 2026',
     image: '/images/Phase Study I.png',
-    path:  '/projects/shader/theBookofShader/01_shapingFunction'
+    path:  '/works/shader/theBookofShader/01_shapingFunction'
   },
   {
     title: '03-Shader-Shapes',
     date:  'Jun. | 2026',
     image: '/images/Shapes Study I.png',
-    path:  '/projects/shader/theBookofShader/03_shapes'
+    path:  '/works/shader/theBookofShader/03_shapes'
   },  
   {
     title: '02-Shader-Colors',
     date:  'Studying',
     image: '/images/Phase Study II.png',
-    path:  '/projects/shader/theBookofShader/02_Colors'
+    path:  '/works/shader/theBookofShader/02_Colors'
   },
   {
     title: '00-Blender-Flag',
     date:  'Aug. | 2026',
     image: '/images/default1.jpg',
-    path:  '/projects/blender/00_blenderFlag'
+    path:  '/works/blender/00_blenderFlag'
   },    
   {
     title: '01-Blender-Firefox',
     date:  'Jul. | 2026',
     image: '/images/Blender-Study-01.png',
-    path:  '/projects/blender/01_Foxes'
+    path:  '/works/blender/01_Foxes'
   },
   {
     title: '02-Blender-Hollow Knight',
     date:  'Aug. | 2026',
     image: '/images/hollowknight.jpg',
-    path:  '/projects/blender/02_HollowKnight'
+    path:  '/works/blender/02_HollowKnight'
   },
   {
     title: 'ASCII Study I',
     date:  'Jul. | 2026',
     image: '/images/baimo.jpg',
-    path:  '/projects/ascii-study-1'
+    path:  '/works/ascii-study-1'
   },
   {
     title: '03-Blender-GirlinWheats',
     date: 'Spe. | 2026',
     image: '/images/Girlwheats.png',
-    path: '/projects/blender/03_GirlinWheats'
+    path: '/works/blender/03_GirlinWheats'
+  },
+  {
+    title: '04-100days Modeling',
+    date: 'Oct. | 2026',
+    image: '/images/ghost2.png',
+    path: '/works/blender/04_100days'
   }
 ]
 </script>
