@@ -32,6 +32,15 @@
   </ul>
 
   <hr>
+  <p><strong>Stack</strong></p>
+  <ul class="about-list">
+    <li><strong>Frontend:</strong> Vue 3, TypeScript, JavaScript, Vite, Vue Router</li>
+    <li><strong>Backend &amp; Data:</strong> Node.js, Fastify, Express, TypeBox, Prisma, MySQL, MongoDB</li>
+    <li><strong>Graphics &amp; 3D:</strong> Three.js, GLSL Shaders, Blender</li>
+    <li><strong>Tools &amp; Deploy:</strong> Git, Cloudflare Pages / Workers, Wrangler, Apifox, Npm</li>
+  </ul>
+
+  <hr>
 
   <p><strong>Contact</strong></p>
   <ul class="about-list">
