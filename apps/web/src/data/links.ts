@@ -41,6 +41,18 @@ export const links: LinkGroup[] = [
       {
         title: 'patriciogonzalezvivo',
         url: 'https://patriciogonzalezvivo.com/'
+      },
+      {
+        title: 'Inigo Quilez',
+        url: 'https://iquilezles.org/'
+      },
+      {
+        title: 'Easing function',
+        url: 'https://easings.net/'
+      },
+      {
+        title: 'Lusion',
+        url: 'https://lusion.co/'
       }
     ]  
   },  
@@ -50,11 +62,11 @@ export const links: LinkGroup[] = [
     links: [
       {
         
-        title: '克劳德',
+        title: 'Cloud Strife',
         url: 'https://zeno.is-a.dev/'
       },
       {
-        title: '酒宴',
+        title: 'Wine',
         url: 'santionispirits.com'
       },
       {
@@ -67,12 +79,24 @@ export const links: LinkGroup[] = [
     title: 'Useful Links',
     links: [
       {
-        title: '软件破解',
+        title: 'CodeKey',
         url: 'https://ckey.run/'
       },
       {
-        title: '在线编译平台',
+        title: 'Mycompiler',
         url: 'https://www.mycompiler.io/'
+      },
+      {
+        title: 'MouseAPI',
+        url: 'https://openwebui.anhuiuniversity.icu/'
+      },
+      {
+        title: 'MouseCenter',
+        url: 'https://anhuiuniversity.icu'
+      },
+      {
+        title: 'OpenGameArt',
+        url: 'https://opengameart.org/'
       }
     ]  
   },  

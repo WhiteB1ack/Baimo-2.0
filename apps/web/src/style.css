@@ -302,3 +302,140 @@ ul.leftnav li {
 
   border:1px solid #000;
 }
+
+/* ------------ links page addon (flong monochrome style) ------------- */
+
+.links-index {
+  margin: 0 0 20px 0;
+  font-size: 12px;
+  line-height: 20px;
+}
+
+.links-index a {
+  padding: 0 2px;
+}
+
+.links-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px 36px;
+  align-items: start;
+}
+
+.links-group {
+  border-top: 1px solid #000000;
+  padding-top: 10px;
+  scroll-margin-top: 12px;
+}
+
+.links-group h3 {
+  margin: 0 0 8px 0;
+  padding: 0;
+  font-size: 14px;
+  font-weight: bold;
+  color: #000000;
+}
+
+.links-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.links-list li {
+  margin: 0;
+  padding: 2px 0;
+  line-height: 18px;
+}
+
+.links-list a {
+  padding: 0 2px;
+  text-decoration: underline;
+}
+
+/* ------------ reference notes addon (flong monochrome style) ------------- */
+
+.ref-page h1 {
+  margin-bottom: 4px;
+}
+
+.ref-page #project-subtitle {
+  margin: 0 0 12px 0;
+  color: #000000;
+}
+
+.ref-page p {
+  margin: 0 0 10px 0;
+}
+
+.ref-index {
+  margin: 0 0 18px 0;
+  font-size: 12px;
+  line-height: 20px;
+}
+
+.ref-index a {
+  padding: 0 2px;
+}
+
+.ref-page h3 {
+  margin: 22px 0 8px 0;
+  padding: 10px 0 0 0;
+  border-top: 1px solid #000000;
+  font-size: 14px;
+  font-weight: bold;
+  scroll-margin-top: 12px;
+}
+
+.ref-page h4 {
+  margin: 12px 0 4px 0;
+  font-size: 12px;
+  font-weight: bold;
+  color: #000000;
+}
+
+.ref-page code {
+  font-family: Consolas, Menlo, Monaco, "Courier New", monospace;
+  font-size: 12px;
+}
+
+.ref-page pre {
+  margin: 6px 0 14px 0;
+  padding: 0;
+  overflow-x: auto;
+  line-height: 1.55;
+}
+
+.ref-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 4px 0 12px 0;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.ref-table th {
+  text-align: left;
+  padding: 4px 6px 4px 0;
+  border-bottom: 1px solid #000000;
+  font-weight: bold;
+}
+
+.ref-table td {
+  padding: 5px 6px 5px 0;
+  border-bottom: 1px dotted #cccccc;
+  vertical-align: top;
+}
+
+.ref-table tr:last-child td {
+  border-bottom: none;
+}
+
+.ref-footer {
+  margin-top: 24px;
+  padding-top: 8px;
+  border-top: 1px solid #000000;
+  color: #666666;
+  font-size: 11px;
+  text-align: right;
+}

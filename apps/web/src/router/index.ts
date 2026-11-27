@@ -102,7 +102,11 @@ const router = createRouter({
             },
             {
               path: 'Prisma',
-              component: () => import('../pages/notes/Patterns/02-Prisma.vue')
+              component: () => import('../pages/notes/Patterns/02-Prisma_schema.vue')
+            },
+            {
+              path: 'PrismaClient',
+              component: () => import('../pages/notes/Patterns/05-Prisma_client.vue')
             },
             {
               path: 'Typebox',
