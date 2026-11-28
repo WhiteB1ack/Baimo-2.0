@@ -13,12 +13,26 @@ export const links: LinkGroup[] = [
   {
     title: 'Friends Links',
     links: [
-      // 换到友链后按此格式添加：
-      // {
-      //   title: 'Friend Name',
-      //   url: 'https://example.com',
-      //   desc: '独立开发 / 图形学笔记'
-      // }
+      {
+        title: 'Serral828',
+        url: 'https://serral828.github.io/',
+        desc: '记录技术与生活。'
+      },
+      {
+        title: '一行栗子',
+        url: 'https://yihanglizi.cn',
+        desc: 'AI 时代的全栈开发工程师'
+      },
+      {
+        title: "shixigege's Blog",
+        url: 'https://shixigege.github.io/my-blog/',
+        desc: '计算机专业学生,技术 / 随想 / 日常'
+      },
+      {
+        "title": "chagumu's blog",
+        "url": "https://chagumu.site/",
+        "desc": "总是学习，总在进步"
+      }
     ]
   },
   {

@@ -11,12 +11,12 @@ export const notes: note[] = [
     path: '/notes/Patterns/Fastify'
   },
   {
-    title: '02-Prisma Schema速查',
+    title: '02-Prisma Schema',
     category: 'Patterns',
     path: '/notes/Patterns/Prisma'
   },  
   {
-    title: '03-Prisma Client速查',
+    title: '03-Prisma Client',
     category: 'Patterns',
     path: '/notes/Patterns/PrismaClient'
   },
