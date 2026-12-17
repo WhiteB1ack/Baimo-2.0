@@ -150,8 +150,20 @@ const router = createRouter({
           path: 'Fullstack',
           children: [
             {
+              path: 'planlist',
+              component: () => import('../pages/systems/Fullstack/PlanList.vue')
+            },
+            {
               path: 'url_shortener',
               component: () => import('../pages/systems/Fullstack/URL-Shortener.vue')
+            },
+            {
+              path: 'quick_drop',
+              component: () => import('../pages/systems/Fullstack/Quick_drop.vue')
+            },
+            {
+              path: 'image_host',
+              component: () => import('../pages/systems/Fullstack/Image-Bed.vue')
             }
           ]
         },
